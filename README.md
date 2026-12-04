@@ -1,5 +1,7 @@
 # dsh-approval-feishu
 
+**中文** | [English](README.en.md)
+
 > 把 [DeepSeek Harness](https://www.deepseek.com/en/harness/)（DSH）的**权限审批**搬到飞书：每当 DeepSeek 要执行需要审批的操作（如沙箱提权命令），插件把审批请求发成一张飞书交互卡片，你在飞书里点「✅ 允许一次」或「❌ 拒绝」，DSH 立刻继续或停止。
 
 ```text
